@@ -16,7 +16,7 @@
     {
       "id": "washu",
       "title": "Preston M. Green Hall",
-      "place": "Washington University in St. Louis",
+      "place": "St. Louis",
       "years": "2006–2010",
       "company": "Hillier / RMJM",
       "tags": [
@@ -30,7 +30,7 @@
       "image": null,
       "status": "final",
       "shelf": 1,
-      "coverLine": "WashU, St. Louis",
+      "coverLine": "St. Louis",
       "link": "https://claycorp.com/project/preston-m-green-hall-washington-university-school-engineering",
       "linkLabel": "Clayco"
     },
@@ -72,7 +72,7 @@
       "status": "final",
       "shelf": 1,
       "coverLine": "Duke Marine Lab",
-      "link": "https://gluckplus.com/project/duke-marine-lab",
+      "link": "https://gluckplus.com/project/duke-university-marine-lab/",
       "linkLabel": "GLUCK+"
     },
     {
@@ -94,7 +94,7 @@
       "status": "final",
       "shelf": 1,
       "coverLine": "New York",
-      "link": "https://gluckplus.com/project/malt-house-gavin-browns-enterprise",
+      "link": "https://gluckplus.com/project/the-malt-house/",
       "linkLabel": "GLUCK+"
     },
     {
@@ -137,7 +137,7 @@
       "status": "final",
       "shelf": 2,
       "coverLine": "The Bronx",
-      "link": "https://lmdevpartners.com/projects/bronx-point/",
+      "link": "https://lmdp.com/projects/bronx-point/",
       "linkLabel": "L+M Development Partners"
     },
     {
@@ -159,7 +159,7 @@
       "status": "final",
       "shelf": 2,
       "coverLine": "Queens, New York",
-      "link": "https://lmdevpartners.com/projects/beach-green-dunes-ii/",
+      "link": "https://lmdp.com/projects/beach-green-dunes-ii/",
       "linkLabel": "L+M Development Partners"
     },
     {
@@ -180,7 +180,7 @@
       "status": "final",
       "shelf": 2,
       "coverLine": "Seattle · New York",
-      "link": "https://senecagroup.com/portfolio/block-18/",
+      "link": "https://senecagroup.com/project/amazon-frontier/",
       "linkLabel": "Seneca Group"
     },
     {
