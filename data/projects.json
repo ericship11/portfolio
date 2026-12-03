@@ -1,0 +1,307 @@
+{
+  "chapters": [
+    {
+      "id": "architect",
+      "title": "Project Architect",
+      "years": "2006–2013"
+    },
+    {
+      "id": "developer",
+      "title": "Development Manager",
+      "years": "2013–now",
+      "note": "Two shelves under one title: development, then places and energy"
+    }
+  ],
+  "projects": [
+    {
+      "id": "washu",
+      "title": "Preston M. Green Hall",
+      "place": "Washington University in St. Louis",
+      "years": "2006–2010",
+      "company": "Hillier / RMJM",
+      "tags": [
+        "Architecture"
+      ],
+      "role": "Project architect",
+      "scale": "84k sf engineering laboratory · LEED Gold",
+      "did": "A fast-track, 16-month design-build, carried from schematic design through construction and closeout.",
+      "outcome": "",
+      "chapter": "architect",
+      "image": null,
+      "status": "final",
+      "shelf": 1,
+      "coverLine": "WashU, St. Louis",
+      "link": "https://claycorp.com/project/preston-m-green-hall-washington-university-school-engineering",
+      "linkLabel": "Clayco"
+    },
+    {
+      "id": "tianjin",
+      "title": "Xiaobailou Center",
+      "place": "Tianjin, China",
+      "years": "2010–2011",
+      "company": "RMJM",
+      "tags": [
+        "Architecture",
+        "Master plans"
+      ],
+      "role": "Architect",
+      "scale": "Three mixed-use towers over a podium",
+      "did": "Master plan and concept design through schematic design.",
+      "outcome": "",
+      "chapter": "architect",
+      "image": null,
+      "status": "final",
+      "shelf": 1,
+      "coverLine": "Tianjin, China"
+    },
+    {
+      "id": "duke",
+      "title": "Marine Science Center",
+      "place": "Duke University Marine Lab, Beaufort, North Carolina",
+      "years": "2011–2013",
+      "company": "GLUCK+",
+      "tags": [
+        "Architecture"
+      ],
+      "role": "Project architect",
+      "scale": "Design-build · LEED Gold",
+      "did": "Concept through design development, including trade packages and preconstruction.",
+      "outcome": "",
+      "chapter": "architect",
+      "image": null,
+      "status": "final",
+      "shelf": 1,
+      "coverLine": "Duke Marine Lab",
+      "link": "https://gluckplus.com/project/duke-marine-lab",
+      "linkLabel": "GLUCK+"
+    },
+    {
+      "id": "malt-house",
+      "title": "Malt House",
+      "place": "New York",
+      "years": "2011–2013",
+      "company": "GLUCK+",
+      "tags": [
+        "Architecture",
+        "Master plans"
+      ],
+      "role": "Project architect",
+      "scale": "500k sf mixed-use · 8 to 15 stories",
+      "did": "Master plan through schematic design for retail, offices, an art gallery and community space, including demolition and preconstruction.",
+      "outcome": "",
+      "chapter": "architect",
+      "image": null,
+      "status": "final",
+      "shelf": 1,
+      "coverLine": "New York",
+      "link": "https://gluckplus.com/project/malt-house-gavin-browns-enterprise",
+      "linkLabel": "GLUCK+"
+    },
+    {
+      "id": "essex",
+      "chapter": "developer",
+      "title": "Essex Crossing and the Market Line",
+      "place": "Lower East Side, New York",
+      "years": "2013–2018",
+      "company": "L+M Development Partners",
+      "tags": [
+        "Development",
+        "Master plans"
+      ],
+      "role": "Technical development manager",
+      "scale": "$1B+ · about 1M sf across three mixed-use towers",
+      "did": "I was the day-to-day technical development manager for the base buildings and their primary destinations: the Market Line food hall, the new Essex Street Market, a multi-level cinema, and the subway connections below.",
+      "outcome": "Homes at a 50/50 mix of affordable and market rate, a public market, a cinema and a health clinic, stacked into one neighborhood. It's the project I never stopped learning from.",
+      "image": null,
+      "status": "final",
+      "shelf": 2,
+      "coverLine": "Lower East Side, NYC",
+      "link": "https://essexcrossingnyc.com/map/",
+      "linkLabel": "Essex Crossing"
+    },
+    {
+      "id": "bronx-point",
+      "chapter": "developer",
+      "title": "Bronx Point",
+      "place": "Harlem River waterfront, the Bronx",
+      "years": "2013–2018",
+      "company": "L+M Development Partners",
+      "tags": [
+        "Development"
+      ],
+      "role": "Development manager",
+      "scale": "530k sf · 24 floors · 542 affordable homes",
+      "did": "I got the project from concept to a real start: affordable homes, the Universal Hip Hop Museum, and a new waterfront park on the Harlem River.",
+      "outcome": "Moving it forward meant navigating a complex joint-venture partnership and city-owned parts of the site, and keeping everyone pointed at the same building.",
+      "image": null,
+      "status": "final",
+      "shelf": 2,
+      "coverLine": "The Bronx",
+      "link": "https://lmdevpartners.com/projects/bronx-point/",
+      "linkLabel": "L+M Development Partners"
+    },
+    {
+      "id": "beach-green",
+      "chapter": "developer",
+      "title": "Beach Green Dunes II",
+      "place": "Queens, New York",
+      "years": "2013–2018",
+      "company": "L+M Development Partners",
+      "tags": [
+        "Development",
+        "Energy"
+      ],
+      "role": "Development manager",
+      "scale": "120k sf · 18 floors · 127 affordable homes",
+      "did": "This was L+M's first Passive House project, and I set it up to be more than one building: a precedent and a standard.",
+      "outcome": "The way we delivered it became how L+M approached every Passive House project after it. PHIUS certified, with ground-source geothermal.",
+      "image": null,
+      "status": "final",
+      "shelf": 2,
+      "coverLine": "Queens, New York",
+      "link": "https://lmdevpartners.com/projects/beach-green-dunes-ii/",
+      "linkLabel": "L+M Development Partners"
+    },
+    {
+      "id": "amazon",
+      "chapter": "developer",
+      "title": "Amazon: Seattle and HQ2",
+      "place": "Seattle · Long Island City, New York",
+      "years": "2018–2019",
+      "company": "Seneca Group",
+      "tags": [
+        "Development"
+      ],
+      "role": "Development manager and owner's rep",
+      "scale": "585k sf · 17-floor office tower · HQ2 due diligence",
+      "did": "For Amazon's East Coast HQ2, I led critical client communication and assessment through due diligence and the deal phase. In Seattle, I oversaw delivery of a 17-floor office tower.",
+      "outcome": "Keeping a steady, professional course on one of the highest-stakes, highest-profile real estate projects in the country.",
+      "image": null,
+      "status": "final",
+      "shelf": 2,
+      "coverLine": "Seattle · New York",
+      "link": "https://senecagroup.com/portfolio/block-18/",
+      "linkLabel": "Seneca Group"
+    },
+    {
+      "id": "downtown-west",
+      "chapter": "developer",
+      "title": "Google Downtown West",
+      "place": "San Jose, California",
+      "years": "2019–2023",
+      "company": "Lendlease, for Google",
+      "tags": [
+        "Master plans",
+        "Development",
+        "Energy"
+      ],
+      "role": "Program lead, master planning and phase 1 readiness",
+      "scale": "80 acres · multi-decade mixed-use district with district utility systems",
+      "did": "I worked out how to give every site in the 80-acre plan its own land-use standards, written to leave the most flexibility for whatever gets built there in the future.",
+      "outcome": "Building strong, trusted working relationships with demanding partners on the client and joint-venture side, and keeping a plan this size moving.",
+      "image": null,
+      "status": "final",
+      "shelf": 3,
+      "coverLine": "San Jose, California",
+      "link": "https://realestate.withgoogle.com/sanjose/",
+      "linkLabel": "Google"
+    },
+    {
+      "id": "desert-sw",
+      "chapter": "developer",
+      "title": "Solar and storage in the desert Southwest",
+      "place": "Arizona and Nevada",
+      "years": "2023–2026",
+      "company": "Aypa Power",
+      "tags": [
+        "Energy"
+      ],
+      "role": "Senior development manager",
+      "scale": "2GW+ pipeline · battery storage up to 250MW / 8 hours · 1GW solar hybrid in development",
+      "did": "I led projects through their earliest stages of development, including a federal land-use application with the Bureau of Land Management for a utility-scale solar and storage project.",
+      "outcome": "Creating opportunity by carefully aligning the project with what each federal agency needed, so their priorities shaped a plan they could all support.",
+      "image": null,
+      "status": "final",
+      "shelf": 3,
+      "coverLine": "Arizona · Nevada"
+    },
+    {
+      "id": "now",
+      "chapter": "developer",
+      "title": "What I'm working on now",
+      "place": "",
+      "years": "2026",
+      "company": "Independent",
+      "tags": [
+        "Energy"
+      ],
+      "role": "Energy and industrial development",
+      "scale": "Pre-development · details to come",
+      "did": "Early planning for a new energy facility. The details stay private for now.",
+      "outcome": "Bringing everything I've learned about places, people and permitting to what comes next.",
+      "image": null,
+      "status": "final",
+      "cover": "in-progress",
+      "shelf": 3
+    },
+    {
+      "id": "home-tahoe",
+      "chapter": "developer",
+      "title": "Our home in Lake Tahoe",
+      "place": "The Sierra",
+      "years": "",
+      "company": "",
+      "tags": [
+        "Homes",
+        "Architecture"
+      ],
+      "role": "Designed and developed",
+      "scale": "Our first home together",
+      "did": "Our first home that was completely ours: a once-in-a-lifetime chance to make a place exactly the way we wanted it.",
+      "outcome": "We created the outdoor living space from scratch and did all of the labor ourselves. Watching those plantings thrive is still one of my favorite things.",
+      "image": "assets/homes/tahoe-roofline.webp",
+      "imageAlt": "A dark roofline beneath tall pines",
+      "status": "final",
+      "shelf": 3,
+      "coverLine": "The Sierra"
+    },
+    {
+      "id": "home-hudson",
+      "chapter": "developer",
+      "title": "Our home in the Hudson Valley",
+      "place": "Hudson Valley, New York",
+      "years": "",
+      "company": "",
+      "tags": [
+        "Homes",
+        "Architecture"
+      ],
+      "role": "Architected, designed and developed",
+      "scale": "A new start in the Northeast",
+      "did": "A new start in the Northeast, closer to the people we love most.",
+      "outcome": "The challenge I set myself: make the smallest possible house feel as large as it possibly can.",
+      "image": "assets/homes/hudson-peak.webp",
+      "imageAlt": "A gabled roof framed by maple branches",
+      "imageNote": "rendering",
+      "status": "final",
+      "shelf": 3,
+      "coverLine": "Hudson Valley"
+    }
+  ],
+  "shelves": [
+    {
+      "n": 1,
+      "chapter": "architect"
+    },
+    {
+      "n": 2,
+      "chapter": "developer",
+      "label": "development"
+    },
+    {
+      "n": 3,
+      "chapter": "developer",
+      "label": "places and energy"
+    }
+  ]
+}
