@@ -186,19 +186,19 @@ button{font:inherit;color:inherit}
 .pol img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;filter:saturate(.92) contrast(1.03)}
 .pol .cap{display:block;height:24cqw;padding-top:4cqw;text-align:center;font:400 8cqw/1.1 "Eric Krancevic Hand","Caveat",cursive;color:#23395b}
 .pol:hover{box-shadow:0 2px 2px rgba(45,32,20,.2),0 18px 28px rgba(45,32,20,.24)}
-.desk:not(.spread) .pol:not(:last-of-type) .cap{visibility:hidden}
+.desk:not(.photos-out) .pol:not(:last-of-type) .cap{visibility:hidden}
 .pscrim{position:absolute;inset:0;z-index:7;background:rgba(246,241,232,.55);backdrop-filter:blur(2px);opacity:0;pointer-events:none;transition:opacity .6s}
-.spread .pscrim{opacity:1;pointer-events:auto}
-.spread .pol{left:var(--sx);top:var(--sy);width:clamp(200px,17vw,300px);rotate:var(--sr);z-index:calc(8 + var(--z))}
-.spread .pol.front{z-index:20;width:clamp(260px,24vw,420px)}
+.photos-out .pscrim{opacity:1;pointer-events:auto}
+.photos-out .pol{left:var(--sx);top:var(--sy);width:clamp(200px,17vw,300px);rotate:var(--sr);z-index:calc(8 + var(--z))}
+.photos-out .pol.front{z-index:20;width:clamp(260px,24vw,420px)}
 .gather{position:absolute;left:50%;bottom:4%;translate:-50% 0;z-index:21;display:none;background:rgba(251,250,246,.95);border:1.5px solid #23395b;border-radius:999px;
   padding:10px 20px;cursor:pointer;font:400 24px/1 "Eric Krancevic Hand","Caveat",cursive;color:#23395b;white-space:nowrap}
-.spread .gather{display:block}
+.photos-out #gather{display:block}
 .sketch .pol{filter:grayscale(1) contrast(1.2)}
 @media (max-width:700px){
   .pol{left:3%;top:3%;width:27vw}
-  .spread .pol{left:var(--msx);top:var(--msy);width:44vw}
-  .spread .pol.front{width:62vw;left:19%;top:22%}
+  .photos-out .pol{left:var(--msx);top:var(--msy);width:44vw}
+  .photos-out .pol.front{width:62vw;left:19%;top:22%}
 }
 </style>
 
@@ -549,25 +549,25 @@ button{font:inherit;color:inherit}
   const gather = document.getElementById('gather');
   const spreadOut = () => {
     if (card.classList.contains('open')) shut();
-    desk.classList.add('spread');
+    desk.classList.add('photos-out');
     pols.forEach(p => p.setAttribute('aria-label', p.querySelector('img').alt + '. Bring to front'));
     setTimeout(() => gather.focus({preventScroll: true}), 500);
   };
   const putAway = () => {
-    desk.classList.remove('spread');
+    desk.classList.remove('photos-out');
     pols.forEach(p => { p.classList.remove('front'); p.setAttribute('aria-label', p.querySelector('img').alt + '. Spread out my photos'); });
     pols[pols.length - 1].focus({preventScroll: true});
   };
   pols.forEach(p => p.addEventListener('click', e => {
     e.stopPropagation();
-    if (!desk.classList.contains('spread')) return spreadOut();
+    if (!desk.classList.contains('photos-out')) return spreadOut();
     const was = p.classList.contains('front');
     pols.forEach(q => q.classList.remove('front'));
     if (!was) p.classList.add('front');
   }));
   gather.addEventListener('click', putAway);
   document.querySelector('.pscrim').addEventListener('click', putAway);
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && desk.classList.contains('spread')) putAway(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && desk.classList.contains('photos-out')) putAway(); });
 
 
   /* postcards */
@@ -576,7 +576,7 @@ button{font:inherit;color:inherit}
   const label = (p, what) => p.setAttribute('aria-label', 'Postcard from ' + p.querySelector('.where').textContent + '. ' + what);
   const fanOut = () => {
     if (card.classList.contains('open')) shut();
-    if (desk.classList.contains('spread')) putAway();
+    if (desk.classList.contains('photos-out')) putAway();
     desk.classList.add('cards');
     pcs.forEach(p => label(p, 'Turn it over'));
     setTimeout(() => cgather.focus({preventScroll: true}), 500);
@@ -595,6 +595,12 @@ button{font:inherit;color:inherit}
   cgather.addEventListener('click', stackUp);
   document.querySelector('.cscrim').addEventListener('click', stackUp);
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && desk.classList.contains('cards')) stackUp(); });
+  /* click anywhere outside the spread-out photos or postcards to put them away */
+  document.addEventListener('click', e => {
+    if (e.target.closest('#story')) return;
+    if (desk.classList.contains('photos-out') && !e.target.closest('.pol, #gather')) putAway();
+    if (desk.classList.contains('cards') && !e.target.closest('.pc, #cgather')) stackUp();
+  });
   const showPostcard = k => { fanOut(); setTimeout(() => flip(pcs.find(p => p.dataset.k === k)), 950); };
 
   /* snowfall across the desk, for the ski pass */
